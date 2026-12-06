@@ -1,11 +1,11 @@
 {"header" : {
   "cloc_url"           : "github.com/AlDanial/cloc",
   "cloc_version"       : "2.06",
-  "elapsed_seconds"    : 6.46279191970825,
-  "n_files"            : 5923,
-  "n_lines"            : 1048649,
-  "files_per_second"   : 916.476976759509,
-  "lines_per_second"   : 162259.440351491,
+  "elapsed_seconds"    : 8.6801609992981,
+  "n_files"            : 5939,
+  "n_lines"            : 1051902,
+  "files_per_second"   : 684.203899038307,
+  "lines_per_second"   : 121184.618590031,
   "report_file"        : "../output/cloc-output.json"},
 "Python" :{
   "nFiles": 2183,
@@ -13,15 +13,15 @@
   "comment": 66934,
   "code": 346818},
 "JavaScript" :{
-  "nFiles": 1625,
-  "blank": 30109,
-  "comment": 55275,
-  "code": 222910},
+  "nFiles": 1633,
+  "blank": 30263,
+  "comment": 55538,
+  "code": 224192},
 "JSX" :{
-  "nFiles": 176,
-  "blank": 4355,
-  "comment": 3059,
-  "code": 63816},
+  "nFiles": 178,
+  "blank": 4446,
+  "comment": 3120,
+  "code": 65076},
 "TypeScript" :{
   "nFiles": 436,
   "blank": 5152,
@@ -48,10 +48,10 @@
   "comment": 3687,
   "code": 6127},
 "SQL" :{
-  "nFiles": 124,
-  "blank": 729,
-  "comment": 1830,
-  "code": 5818},
+  "nFiles": 130,
+  "blank": 734,
+  "comment": 1883,
+  "code": 5902},
 "CUDA" :{
   "nFiles": 8,
   "blank": 475,
@@ -208,7 +208,7 @@
   "comment": 4,
   "code": 0},
 "SUM": {
-  "blank": 126390,
-  "comment": 146842,
-  "code": 775417,
-  "nFiles": 5923} }
+  "blank": 126640,
+  "comment": 147219,
+  "code": 778043,
+  "nFiles": 5939} }
