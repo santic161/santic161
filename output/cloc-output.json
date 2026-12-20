@@ -1,11 +1,11 @@
 {"header" : {
   "cloc_url"           : "github.com/AlDanial/cloc",
   "cloc_version"       : "2.06",
-  "elapsed_seconds"    : 10.9560570716858,
-  "n_files"            : 6873,
-  "n_lines"            : 1184252,
-  "files_per_second"   : 627.324223945692,
-  "lines_per_second"   : 108091.076219429,
+  "elapsed_seconds"    : 8.22582197189331,
+  "n_files"            : 7100,
+  "n_lines"            : 1226022,
+  "files_per_second"   : 863.135626355626,
+  "lines_per_second"   : 149045.530548701,
   "report_file"        : "../output/cloc-output.json"},
 "Python" :{
   "nFiles": 2183,
@@ -13,20 +13,20 @@
   "comment": 66934,
   "code": 346818},
 "JavaScript" :{
-  "nFiles": 1709,
-  "blank": 30723,
-  "comment": 56632,
-  "code": 230861},
+  "nFiles": 1731,
+  "blank": 31050,
+  "comment": 57137,
+  "code": 234213},
 "TypeScript" :{
-  "nFiles": 1191,
-  "blank": 12343,
-  "comment": 5824,
-  "code": 162511},
+  "nFiles": 1380,
+  "blank": 14450,
+  "comment": 7002,
+  "code": 192871},
 "JSX" :{
-  "nFiles": 178,
-  "blank": 4453,
-  "comment": 3125,
-  "code": 65162},
+  "nFiles": 179,
+  "blank": 4474,
+  "comment": 3138,
+  "code": 65475},
 "D" :{
   "nFiles": 813,
   "blank": 0,
@@ -37,16 +37,16 @@
   "blank": 3114,
   "comment": 8439,
   "code": 15260},
+"SQL" :{
+  "nFiles": 178,
+  "blank": 1020,
+  "comment": 2379,
+  "code": 10103},
 "C++" :{
   "nFiles": 87,
   "blank": 1780,
   "comment": 2500,
   "code": 8214},
-"SQL" :{
-  "nFiles": 166,
-  "blank": 852,
-  "comment": 2048,
-  "code": 7445},
 "C" :{
   "nFiles": 89,
   "blank": 1252,
@@ -58,25 +58,25 @@
   "comment": 230,
   "code": 4040},
 "Bourne Shell" :{
-  "nFiles": 54,
-  "blank": 565,
-  "comment": 1264,
-  "code": 3450},
+  "nFiles": 56,
+  "blank": 586,
+  "comment": 1312,
+  "code": 3724},
 "Astro" :{
   "nFiles": 45,
-  "blank": 205,
+  "blank": 206,
   "comment": 17,
-  "code": 2646},
+  "code": 2654},
 "Java" :{
   "nFiles": 20,
   "blank": 309,
   "comment": 337,
   "code": 1797},
 "Dockerfile" :{
-  "nFiles": 45,
-  "blank": 367,
-  "comment": 705,
-  "code": 1384},
+  "nFiles": 46,
+  "blank": 369,
+  "comment": 713,
+  "code": 1408},
 "Assembly" :{
   "nFiles": 8,
   "blank": 47,
@@ -84,9 +84,9 @@
   "code": 1083},
 "PowerShell" :{
   "nFiles": 13,
-  "blank": 109,
-  "comment": 155,
-  "code": 806},
+  "blank": 113,
+  "comment": 160,
+  "code": 848},
 "make" :{
   "nFiles": 25,
   "blank": 151,
@@ -213,7 +213,7 @@
   "comment": 4,
   "code": 0},
 "SUM": {
-  "blank": 134803,
-  "comment": 153018,
-  "code": 896431,
-  "nFiles": 6873} }
+  "blank": 137454,
+  "comment": 155106,
+  "code": 933462,
+  "nFiles": 7100} }
